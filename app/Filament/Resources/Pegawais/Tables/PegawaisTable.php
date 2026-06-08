@@ -23,7 +23,7 @@ class PegawaisTable
                 TextColumn::make('nama')
                     ->searchable(),
                 TextColumn::make('gender')
-                    ->badge(),
+                    ->badge(),  
                 TextColumn::make('divisi.nama_divisi')
                     ->label('Divisi')
                     ->searchable()
